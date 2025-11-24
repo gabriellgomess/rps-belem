@@ -623,6 +623,10 @@ class NfseSOAPClient
                 $resultado['nfse_count'] = $nfseNodes->length;
                 $resultado['nfse_list'] = array();
 
+                // Carrega classe RPS para atualização automática
+                require_once __DIR__ . '/rps.php';
+                $rpsRepo = new RPS();
+
                 foreach ($nfseNodes as $node) {
                     $nfse = array();
 
@@ -633,6 +637,25 @@ class NfseSOAPClient
                         $nfse['codigo_verificacao'] = $infNfse->getElementsByTagName('CodigoVerificacao')->item(0)?->nodeValue;
                         $nfse['data_emissao'] = $infNfse->getElementsByTagName('DataEmissao')->item(0)?->nodeValue;
                         $nfse['competencia'] = $infNfse->getElementsByTagName('Competencia')->item(0)?->nodeValue;
+
+                        // Extrai IdentificacaoRps (para atualizar banco)
+                        $rpsNode = $infNfse->getElementsByTagName('IdentificacaoRps')->item(0);
+                        if ($rpsNode) {
+                            $nfse['rps_numero'] = $rpsNode->getElementsByTagName('Numero')->item(0)?->nodeValue;
+                            $nfse['rps_serie'] = $rpsNode->getElementsByTagName('Serie')->item(0)?->nodeValue;
+                            $nfse['rps_tipo'] = $rpsNode->getElementsByTagName('Tipo')->item(0)?->nodeValue;
+
+                            // Atualiza RPS no banco de dados automaticamente
+                            if ($nfse['rps_numero'] && $nfse['rps_serie'] && $nfse['numero']) {
+                                $rpsRepo->atualizarRpsComNfse(
+                                    $nfse['rps_numero'],
+                                    $nfse['rps_serie'],
+                                    $nfse['numero'],
+                                    $nfse['codigo_verificacao'] ?? '',
+                                    $nfse['data_emissao'] ?? date('Y-m-d')
+                                );
+                            }
+                        }
 
                         // Valores
                         $valores = $infNfse->getElementsByTagName('ValoresNfse')->item(0);

@@ -106,3 +106,35 @@
 [2025-11-24 10:51:54] [INFO] Enviando via cURL (sem SOAPAction header)
 [2025-11-24 10:51:54] [INFO] HTTP Code: 200
 [2025-11-24 10:51:54] [INFO] Consulta lote concluída - Situação: 4
+[2025-11-24 11:13:24] [INFO] Conectando com Windows Authentication
+[2025-11-24 11:13:24] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 11:13:24] [INFO] Conectando com Windows Authentication
+[2025-11-24 11:13:24] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 11:13:25] [INFO] Conectando com Windows Authentication
+[2025-11-24 11:13:25] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 11:13:25] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 11:13:25] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 11:13:32] [INFO] Conectando com Windows Authentication
+[2025-11-24 11:13:32] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 11:13:32] [INFO] Cliente SOAP inicializado (non-WSDL) - Ambiente: producao - URL: https://notafiscal.belem.pa.gov.br/notafiscal-abrasfv203-ws/NotaFiscalSoap
+[2025-11-24 11:13:32] [INFO] Consultando Lote RPS - Protocolo: 057045610
+[2025-11-24 11:13:32] [INFO] Iniciando assinatura manual de Consulta de Lote (URI vazio)
+[2025-11-24 11:13:32] [INFO] DigestValue calculado: Kq6ZyPuTwuFmpgNRL93CbzCxrOk=
+[2025-11-24 11:13:32] [INFO] SignedInfo canonicalizado (primeiros 100 chars): <SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www
+[2025-11-24 11:13:32] [INFO] SignatureValue gerado (primeiros 50 chars): VYo6ezW3GujdFaSYlHEWbWkHBDER4cP3YXncnN8ZHqYiilmTdp
+[2025-11-24 11:13:32] [INFO] XML de Consulta assinado manualmente com sucesso (URI vazio)
+[2025-11-24 11:13:32] [INFO] Enviando via cURL (sem SOAPAction header)
+[2025-11-24 11:13:32] [INFO] HTTP Code: 200
+[2025-11-24 11:13:32] [INFO] Consulta lote concluída - Situação: 4
+[2025-11-24 14:18:53] [INFO] Conectando com Windows Authentication
+[2025-11-24 14:18:54] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 14:18:54] [INFO] Conectando com Windows Authentication
+[2025-11-24 14:18:54] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 14:18:55] [INFO] Conectando com Windows Authentication
+[2025-11-24 14:18:55] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 14:18:55] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 14:18:55] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 14:19:00] [INFO] Conectando com Windows Authentication
+[2025-11-24 14:19:00] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 14:19:01] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 14:19:01] [INFO] Total de RPS pendentes: 510199

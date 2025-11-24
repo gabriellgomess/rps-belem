@@ -119,6 +119,41 @@ class RPS {
     }
     
     /**
+     * Atualiza RPS com dados da NFS-e gerada
+     */
+    public function atualizarRpsComNfse($numeroRps, $serieRps, $numeroNfse, $codigoVerificacao, $dataEmissao) {
+        try {
+            $sql = "UPDATE dbo.RPS
+                    SET NumeroNFe = ?,
+                        Verificacao = ?,
+                        DataEnvio = ?,
+                        Situacao = 'S'
+                    WHERE Numero = ? AND Serie = ?";
+            
+            // Formata data para SQL Server (Y-m-d H:i:s)
+            // A data vem do XML geralmente como YYYY-MM-DDTHH:MM:SS
+            $dataSql = date('Y-m-d H:i:s', strtotime($dataEmissao));
+
+            $params = array(
+                $numeroNfse,
+                $codigoVerificacao,
+                $dataSql,
+                $numeroRps,
+                $serieRps
+            );
+            
+            $this->db->query($sql, $params);
+            logMessage("RPS {$numeroRps}/{$serieRps} atualizado com NFS-e {$numeroNfse}");
+            
+            return true;
+        } catch (Exception $e) {
+            logMessage("Erro ao atualizar RPS {$numeroRps}: " . $e->getMessage(), 'ERROR');
+            // Não lança exceção para não interromper o fluxo principal
+            return false;
+        }
+    }
+    
+    /**
      * Atualiza situação do RPS após transmissão
      */
     public function atualizarSituacao($numero, $serie, $situacao, $numeroNFe = null, $verificacao = null, $dataEnvio = null) {
@@ -168,7 +203,7 @@ class RPS {
             $sql = "SELECT 
                         COUNT(*) as total,
                         SUM(CASE WHEN Situacao = 'N' OR Situacao IS NULL THEN 1 ELSE 0 END) as pendentes,
-                        SUM(CASE WHEN Situacao = 'A' THEN 1 ELSE 0 END) as transmitidos,
+                        SUM(CASE WHEN Situacao = 'S' THEN 1 ELSE 0 END) as transmitidos,
                         SUM(CASE WHEN M_Cancelamento IS NOT NULL THEN 1 ELSE 0 END) as cancelados,
                         SUM(Valor) as valor_total,
                         SUM(Imposto) as imposto_total
