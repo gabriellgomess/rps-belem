@@ -1424,9 +1424,46 @@ async function consultarPorProtocolo() {
         adicionarLog(`Consultando protocolo ${protocolo}...`);
 
         let cnpjParaConsulta = dadosEmpresa.cnpj;
+        
+        console.log('DEBUG - Consultar Protocolo - Dados Empresa:', dadosEmpresa);
+        console.log('DEBUG - CNPJ para consulta:', cnpjParaConsulta);
 
-        // Se não tiver CNPJ carregado (ou for o padrão de zeros), pede para o usuário
-        if (!cnpjParaConsulta || cnpjParaConsulta === '00000000000000') {
+        // Limpa para verificação
+        let cnpjNumerico = cnpjParaConsulta ? cnpjParaConsulta.replace(/\D/g, '') : '';
+        let cnpjInvalido = !cnpjNumerico || cnpjNumerico === '00000000000000' || cnpjNumerico.length !== 14;
+
+        // Se inválido, tenta buscar novamente do backend antes de pedir
+        if (cnpjInvalido) {
+            console.log('CNPJ inválido ou ausente, tentando buscar novamente...');
+            try {
+                const respEmpresa = await api.buscarEmpresa();
+                if (respEmpresa.success && respEmpresa.empresa && respEmpresa.empresa.cnpj) {
+                    // Atualiza global
+                    dadosEmpresa = {
+                        nome: respEmpresa.empresa.razao_social || respEmpresa.empresa.fantasia,
+                        cnpj: respEmpresa.empresa.cnpj,
+                        inscricao_municipal: respEmpresa.empresa.inscricao_municipal || ''
+                    };
+                    cnpjParaConsulta = dadosEmpresa.cnpj;
+                    
+                    // Recalcula validade
+                    cnpjNumerico = cnpjParaConsulta ? cnpjParaConsulta.replace(/\D/g, '') : '';
+                    if (cnpjNumerico && cnpjNumerico !== '00000000000000' && cnpjNumerico.length === 14) {
+                        cnpjInvalido = false; // Agora é válido!
+                        console.log('Dados recuperados com sucesso:', dadosEmpresa);
+                        
+                        // Atualiza campos na tela se existirem
+                        const cnpjField = document.getElementById('prestador-cnpj');
+                        if (cnpjField) cnpjField.value = formatarCNPJ(dadosEmpresa.cnpj);
+                    }
+                }
+            } catch (e) {
+                console.error('Erro ao tentar recuperar empresa:', e);
+            }
+        }
+
+        // Se AINDA não tiver CNPJ válido, pede para o usuário
+        if (cnpjInvalido) {
             toggleLoading(false); // Pausa loading para o prompt
             const { value: cnpjDigitado } = await Swal.fire({
                 title: 'CNPJ da Empresa',
@@ -1493,9 +1530,41 @@ async function consultarPorRps() {
         adicionarLog(`Consultando RPS ${numeroRps}/${serieRps}...`);
 
         let cnpjParaConsulta = dadosEmpresa.cnpj;
+        
+        console.log('DEBUG - Consultar RPS - Dados Empresa:', dadosEmpresa);
+        console.log('DEBUG - CNPJ para consulta:', cnpjParaConsulta);
 
-        // Se não tiver CNPJ carregado (ou for o padrão de zeros), pede para o usuário
-        if (!cnpjParaConsulta || cnpjParaConsulta === '00000000000000') {
+        // Limpa para verificação
+        let cnpjNumerico = cnpjParaConsulta ? cnpjParaConsulta.replace(/\D/g, '') : '';
+        let cnpjInvalido = !cnpjNumerico || cnpjNumerico === '00000000000000' || cnpjNumerico.length !== 14;
+
+        // Se inválido, tenta buscar novamente do backend antes de pedir
+        if (cnpjInvalido) {
+            console.log('CNPJ inválido ou ausente, tentando buscar novamente...');
+            try {
+                const respEmpresa = await api.buscarEmpresa();
+                if (respEmpresa.success && respEmpresa.empresa && respEmpresa.empresa.cnpj) {
+                    dadosEmpresa = {
+                        nome: respEmpresa.empresa.razao_social || respEmpresa.empresa.fantasia,
+                        cnpj: respEmpresa.empresa.cnpj,
+                        inscricao_municipal: respEmpresa.empresa.inscricao_municipal || ''
+                    };
+                    cnpjParaConsulta = dadosEmpresa.cnpj;
+                    
+                    // Recalcula validade
+                    cnpjNumerico = cnpjParaConsulta ? cnpjParaConsulta.replace(/\D/g, '') : '';
+                    if (cnpjNumerico && cnpjNumerico !== '00000000000000' && cnpjNumerico.length === 14) {
+                        cnpjInvalido = false; // Agora é válido!
+                        console.log('Dados recuperados com sucesso:', dadosEmpresa);
+                    }
+                }
+            } catch (e) {
+                console.error('Erro ao tentar recuperar empresa:', e);
+            }
+        }
+
+        // Se AINDA não tiver CNPJ válido, pede para o usuário
+        if (cnpjInvalido) {
             toggleLoading(false);
             const { value: cnpjDigitado } = await Swal.fire({
                 title: 'CNPJ da Empresa',
