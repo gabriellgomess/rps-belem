@@ -1,0 +1,11 @@
+stdClass Object
+(
+    [EnviarLoteRpsResposta] => stdClass Object
+        (
+            [NumeroLote] => 1763406724
+            [DataRecebimento] => 2025-11-17T16:14:28
+            [Protocolo] => 057044451
+            [ListaMensagemRetorno] => 
+        )
+
+)

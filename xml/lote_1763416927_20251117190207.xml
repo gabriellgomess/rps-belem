@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EnviarLoteRpsEnvio>
+  <LoteRps Id="lote1763416927" versao="2.03">
+    <NumeroLote>1763416927</NumeroLote>
+    <CpfCnpj>
+      <Cnpj>08226449000184</Cnpj>
+    </CpfCnpj>
+    <InscricaoMunicipal>1748374</InscricaoMunicipal>
+    <QuantidadeRps>1</QuantidadeRps>
+    <ListaRps>
+      <Rps>
+        <InfDeclaracaoPrestacaoServico Id="">
+          <Rps Id="">
+            <IdentificacaoRps>
+              <Numero>542712</Numero>
+              <Serie>NF</Serie>
+              <Tipo>1</Tipo>
+            </IdentificacaoRps>
+            <DataEmissao>2025-11-17</DataEmissao>
+            <Status>1</Status>
+          </Rps>
+          <Competencia>2025-11-17</Competencia>
+          <Servico>
+            <Valores>
+              <ValorServicos>88.00</ValorServicos>
+            </Valores>
+            <IssRetido>2</IssRetido>
+            <ItemListaServico>01.01</ItemListaServico>
+            <CodigoCnae>551080300</CodigoCnae>
+            <Discriminacao>Hospedagem</Discriminacao>
+            <CodigoMunicipio>1501402</CodigoMunicipio>
+            <ExigibilidadeISS>1</ExigibilidadeISS>
+            <MunicipioIncidencia>1501402</MunicipioIncidencia>
+          </Servico>
+          <Prestador>
+            <CpfCnpj>
+              <Cnpj>08226449000184</Cnpj>
+            </CpfCnpj>
+            <InscricaoMunicipal>1748374</InscricaoMunicipal>
+          </Prestador>
+          <OptanteSimplesNacional>2</OptanteSimplesNacional>
+          <IncentivoFiscal>2</IncentivoFiscal>
+        </InfDeclaracaoPrestacaoServico>
+      </Rps>
+    </ListaRps>
+  </LoteRps>
+</EnviarLoteRpsEnvio>

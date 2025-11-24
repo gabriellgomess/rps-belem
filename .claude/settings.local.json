@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(php -S:*)",
+      "Bash(php:*)",
+      "Bash(findstr:*)",
+      "Bash(cat:*)",
+      "Bash(dir:*)",
+      "Bash(curl:*)",
+      "Bash(nul)",
+      "Bash(del /Q INFORMACOES_PARA_PREFEITURA.txt DETALHES_TECNICOS_ASSINATURA.txt EVIDENCIA_PROTOCOLO_VALIDO.txt 2)",
+      "Bash(del /Q test-db.php test_empresa.php test-rps-dates.php test-update-rps.php test-php-config.php test-conexao-prefeitura.php test-consulta-assinada.php test-consulta-sem-assinatura.php test-namespace-consulta.php test-consulta-lote-real.php verificar-versao.php debug-consulta-assinatura.php gerar-exemplo-consulta.php ANALISE-CONSULTA-RPS.md IMPLEMENTACAO-ASSINATURA-CONSULTA.md)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EnviarLoteRpsEnvio xmlns="http://www.abrasf.org.br/nfse.xsd">
+  <LoteRps Id="lote1762975102" versao="2.03">
+    <NumeroLote>1762975102</NumeroLote>
+    <CpfCnpj>
+      <Cnpj>08226449000184</Cnpj>
+    </CpfCnpj>
+    <QuantidadeRps>1</QuantidadeRps>
+    <ListaRps>
+      <Rps>
+        <InfDeclaracaoPrestacaoServico Id="rps1">
+          <Rps Id="">
+            <IdentificacaoRps>
+              <Numero>1</Numero>
+              <Serie>NF</Serie>
+              <Tipo>A</Tipo>
+            </IdentificacaoRps>
+            <DataEmissao>2025-11-12</DataEmissao>
+            <Status>1</Status>
+          </Rps>
+          <Competencia>2025-11-12</Competencia>
+          <Servico>
+            <Valores>
+              <ValorServicos>94.00</ValorServicos>
+              <ValorPis>0.61</ValorPis>
+              <ValorCofins>2.82</ValorCofins>
+            </Valores>
+            <IssRetido>2</IssRetido>
+            <ItemListaServico>01.01</ItemListaServico>
+            <CodigoCnae>551080302</CodigoCnae>
+            <Discriminacao>Hospedagem</Discriminacao>
+            <CodigoMunicipio>1501402</CodigoMunicipio>
+            <ExigibilidadeISS>1</ExigibilidadeISS>
+            <MunicipioIncidencia>1501402</MunicipioIncidencia>
+          </Servico>
+          <Prestador>
+            <CpfCnpj>
+              <Cnpj>08226449000184</Cnpj>
+            </CpfCnpj>
+          </Prestador>
+          <OptanteSimplesNacional>2</OptanteSimplesNacional>
+          <IncentivoFiscal>2</IncentivoFiscal>
+        </InfDeclaracaoPrestacaoServico>
+      </Rps>
+    </ListaRps>
+  </LoteRps>
+  <ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+  <ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+    <ds:SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+  <ds:Reference URI="#lote1762975102"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><ds:DigestValue>INcefdul8tX4nHED8y9Dpr0y0RQ=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>QFrnCY5YByhtBbF6E+eALKYzmEjXy9FAQU0RXcuIcKRxvAI/suBJZrtnF3fBVjJj/pT9hBCUqSiJEiHq/XAzPNguiFBaRKF/4b80Hv5Q8i5PdO6jVI7F2xd6atR9vGOvL3BNNyloVWxAFd62jErJDaQd1SVPNfzaSsFKizduznjkmhS1KZayzFZxD7ETFRKjJASIoIbKfkgpdY6LMV1r8Mn+0fhQXQH2F8az4K5edUE5PHqJsk1+pdjFUpCRV3czwPpE48r7dAfF0VwetITCaJIZwOePR2KP1JzIDS7eH1JTyX6w+4/02O17oH2KP5tQufetUYyJmqzt/TIIoopzrQ==</ds:SignatureValue>
+<ds:KeyInfo><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data></ds:KeyInfo></ds:Signature>
+</EnviarLoteRpsEnvio>

@@ -1,0 +1,54 @@
+[2025-11-24 10:05:17] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:05:17] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:05:17] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:05:17] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:05:18] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:05:18] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:05:18] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 10:05:18] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 10:05:37] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:05:37] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:05:37] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:05:37] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:05:37] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:05:37] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:05:37] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 10:05:37] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 10:06:03] [INFO] Cliente SOAP inicializado (non-WSDL) - Ambiente: producao - URL: https://notafiscal.belem.pa.gov.br/notafiscal-abrasfv203-ws/NotaFiscalSoap
+[2025-11-24 10:06:03] [INFO] Consultando Lote RPS - Protocolo: 057045659
+[2025-11-24 10:06:03] [INFO] Iniciando assinatura manual de Consulta de Lote (URI vazio)
+[2025-11-24 10:06:03] [INFO] DigestValue calculado: gxGnuETIPQ+LLBw2seMHu5XBYQc=
+[2025-11-24 10:06:03] [INFO] SignedInfo canonicalizado (primeiros 100 chars): <SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www
+[2025-11-24 10:06:03] [INFO] SignatureValue gerado (primeiros 50 chars): Kjtmze+uOzvxffi3keumpoQROqPzBz2arfeRhULffARuEmsbYr
+[2025-11-24 10:06:03] [INFO] XML de Consulta assinado manualmente com sucesso (URI vazio)
+[2025-11-24 10:06:03] [INFO] Enviando via cURL (sem SOAPAction header)
+[2025-11-24 10:06:04] [INFO] HTTP Code: 200
+[2025-11-24 10:06:04] [INFO] Consulta lote concluída - Situação: 4
+[2025-11-24 10:09:26] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:09:26] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:09:26] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:09:26] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:09:27] [INFO] Conectando com Windows Authentication
+[2025-11-24 10:09:27] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 10:09:27] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 10:09:27] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 10:09:45] [INFO] Cliente SOAP inicializado (non-WSDL) - Ambiente: producao - URL: https://notafiscal.belem.pa.gov.br/notafiscal-abrasfv203-ws/NotaFiscalSoap
+[2025-11-24 10:09:45] [INFO] Consultando Lote RPS - Protocolo: 057045659
+[2025-11-24 10:09:45] [INFO] Iniciando assinatura manual de Consulta de Lote (URI vazio)
+[2025-11-24 10:09:45] [INFO] DigestValue calculado: gxGnuETIPQ+LLBw2seMHu5XBYQc=
+[2025-11-24 10:09:45] [INFO] SignedInfo canonicalizado (primeiros 100 chars): <SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www
+[2025-11-24 10:09:46] [INFO] SignatureValue gerado (primeiros 50 chars): Kjtmze+uOzvxffi3keumpoQROqPzBz2arfeRhULffARuEmsbYr
+[2025-11-24 10:09:46] [INFO] XML de Consulta assinado manualmente com sucesso (URI vazio)
+[2025-11-24 10:09:46] [INFO] Enviando via cURL (sem SOAPAction header)
+[2025-11-24 10:09:47] [INFO] HTTP Code: 200
+[2025-11-24 10:09:47] [INFO] Consulta lote concluída - Situação: 4
+[2025-11-24 10:10:22] [INFO] Cliente SOAP inicializado (non-WSDL) - Ambiente: producao - URL: https://notafiscal.belem.pa.gov.br/notafiscal-abrasfv203-ws/NotaFiscalSoap
+[2025-11-24 10:10:22] [INFO] Consultando Lote RPS - Protocolo: 057103375
+[2025-11-24 10:10:22] [INFO] Iniciando assinatura manual de Consulta de Lote (URI vazio)
+[2025-11-24 10:10:22] [INFO] DigestValue calculado: IU32L6BF12YV/uKVgaPlELpqG2Y=
+[2025-11-24 10:10:22] [INFO] SignedInfo canonicalizado (primeiros 100 chars): <SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www
+[2025-11-24 10:10:22] [INFO] SignatureValue gerado (primeiros 50 chars): hJg46TuvPuOD4DTeLhEjmEElyzgkjDEkfeouvFKto12FiyzIz3
+[2025-11-24 10:10:22] [INFO] XML de Consulta assinado manualmente com sucesso (URI vazio)
+[2025-11-24 10:10:22] [INFO] Enviando via cURL (sem SOAPAction header)
+[2025-11-24 10:10:22] [INFO] HTTP Code: 200
+[2025-11-24 10:10:22] [INFO] Consulta lote concluída - Situação: 3
