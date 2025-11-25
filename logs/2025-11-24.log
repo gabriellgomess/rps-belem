@@ -138,3 +138,205 @@
 [2025-11-24 14:19:00] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
 [2025-11-24 14:19:01] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
 [2025-11-24 14:19:01] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 14:36:27] [INFO] Conectando com Windows Authentication
+[2025-11-24 14:36:28] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 14:36:28] [INFO] RPS #510222 encontrado
+[2025-11-24 18:09:04] [INFO] Conectando com Windows Authentication
+[2025-11-24 18:09:04] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 18:09:05] [INFO] Conectando com Windows Authentication
+[2025-11-24 18:09:05] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 18:09:06] [INFO] Conectando com Windows Authentication
+[2025-11-24 18:09:06] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 18:09:06] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 18:09:06] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 18:11:01] [INFO] Conectando com Windows Authentication
+[2025-11-24 18:11:02] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 18:11:02] [INFO] Cliente SOAP inicializado (non-WSDL) - Ambiente: producao - URL: https://notafiscal.belem.pa.gov.br/notafiscal-abrasfv203-ws/NotaFiscalSoap
+[2025-11-24 18:11:02] [INFO] Consultando Lote RPS - Protocolo: 057106474
+[2025-11-24 18:11:02] [INFO] Iniciando assinatura manual de Consulta de Lote (URI vazio)
+[2025-11-24 18:11:02] [INFO] DigestValue calculado: c5zq0AApq7hqQ2iNhJyl6wKLTXs=
+[2025-11-24 18:11:02] [INFO] SignedInfo canonicalizado (primeiros 100 chars): <SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www
+[2025-11-24 18:11:02] [INFO] SignatureValue gerado (primeiros 50 chars): B7ojDv1rAFnvjul/Q89cri1y4BXtuMdtr335Bbk5LfZxmqCcHw
+[2025-11-24 18:11:02] [INFO] XML de Consulta assinado manualmente com sucesso (URI vazio)
+[2025-11-24 18:11:02] [INFO] Enviando via cURL (sem SOAPAction header)
+[2025-11-24 18:11:03] [INFO] HTTP Code: 200
+[2025-11-24 18:11:03] [INFO] Conectando com Windows Authentication
+[2025-11-24 18:11:03] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 18:11:03] [INFO] RPS 543534/NF atualizado com NFS-e 534473
+[2025-11-24 18:11:03] [INFO] Consulta lote concluída - Situação: 4
+[2025-11-24 18:11:24] [INFO] Cliente SOAP inicializado (non-WSDL) - Ambiente: producao - URL: https://notafiscal.belem.pa.gov.br/notafiscal-abrasfv203-ws/NotaFiscalSoap
+[2025-11-24 18:11:24] [INFO] Consultando Lote RPS - Protocolo: 057105941
+[2025-11-24 18:11:24] [INFO] Iniciando assinatura manual de Consulta de Lote (URI vazio)
+[2025-11-24 18:11:24] [INFO] DigestValue calculado: UtaBhYO7muanvQqOSP0oKk23mTE=
+[2025-11-24 18:11:24] [INFO] SignedInfo canonicalizado (primeiros 100 chars): <SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www
+[2025-11-24 18:11:24] [INFO] SignatureValue gerado (primeiros 50 chars): S16qs25oEt6DzvUUB1k3rChUwSXNEzPX3LR3uwSaWzYf5klJO7
+[2025-11-24 18:11:24] [INFO] XML de Consulta assinado manualmente com sucesso (URI vazio)
+[2025-11-24 18:11:24] [INFO] Enviando via cURL (sem SOAPAction header)
+[2025-11-24 18:11:25] [INFO] HTTP Code: 200
+[2025-11-24 18:11:25] [INFO] Conectando com Windows Authentication
+[2025-11-24 18:11:25] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 18:11:25] [INFO] RPS 543526/NF atualizado com NFS-e 534472
+[2025-11-24 18:11:25] [INFO] Consulta lote concluída - Situação: 4
+[2025-11-24 18:11:39] [INFO] Cliente SOAP inicializado (non-WSDL) - Ambiente: producao - URL: https://notafiscal.belem.pa.gov.br/notafiscal-abrasfv203-ws/NotaFiscalSoap
+[2025-11-24 18:11:39] [INFO] Consultando Lote RPS - Protocolo: 057105786
+[2025-11-24 18:11:39] [INFO] Iniciando assinatura manual de Consulta de Lote (URI vazio)
+[2025-11-24 18:11:39] [INFO] DigestValue calculado: WAa1+d2jl5bVdxRWBwBZz74ITiE=
+[2025-11-24 18:11:39] [INFO] SignedInfo canonicalizado (primeiros 100 chars): <SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#"><CanonicalizationMethod Algorithm="http://www
+[2025-11-24 18:11:39] [INFO] SignatureValue gerado (primeiros 50 chars): QJJ2js/QlfdSe1W1BzaLEIbncyXkxnEv9lEL9894aQQ0J7RJVh
+[2025-11-24 18:11:39] [INFO] XML de Consulta assinado manualmente com sucesso (URI vazio)
+[2025-11-24 18:11:39] [INFO] Enviando via cURL (sem SOAPAction header)
+[2025-11-24 18:11:46] [INFO] HTTP Code: 200
+[2025-11-24 18:11:46] [INFO] Conectando com Windows Authentication
+[2025-11-24 18:11:46] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 18:11:46] [INFO] RPS 543504/NF atualizado com NFS-e 534439
+[2025-11-24 18:11:46] [INFO] RPS 543503/NF atualizado com NFS-e 534440
+[2025-11-24 18:11:46] [INFO] RPS 543506/NF atualizado com NFS-e 534437
+[2025-11-24 18:11:46] [INFO] RPS 543505/NF atualizado com NFS-e 534438
+[2025-11-24 18:11:46] [INFO] RPS 543507/NF atualizado com NFS-e 534436
+[2025-11-24 18:11:46] [INFO] RPS 543508/NF atualizado com NFS-e 534435
+[2025-11-24 18:11:46] [INFO] RPS 543509/NF atualizado com NFS-e 534434
+[2025-11-24 18:11:46] [INFO] RPS 543510/NF atualizado com NFS-e 534433
+[2025-11-24 18:11:46] [INFO] RPS 543511/NF atualizado com NFS-e 534432
+[2025-11-24 18:11:46] [INFO] RPS 543512/NF atualizado com NFS-e 534431
+[2025-11-24 18:11:46] [INFO] RPS 543513/NF atualizado com NFS-e 534430
+[2025-11-24 18:11:46] [INFO] RPS 543514/NF atualizado com NFS-e 534429
+[2025-11-24 18:11:46] [INFO] RPS 543515/NF atualizado com NFS-e 534428
+[2025-11-24 18:11:46] [INFO] RPS 543516/NF atualizado com NFS-e 534427
+[2025-11-24 18:11:46] [INFO] RPS 543479/NF atualizado com NFS-e 534461
+[2025-11-24 18:11:46] [INFO] RPS 543478/NF atualizado com NFS-e 534462
+[2025-11-24 18:11:46] [INFO] RPS 543480/NF atualizado com NFS-e 534460
+[2025-11-24 18:11:46] [INFO] RPS 543482/NF atualizado com NFS-e 534458
+[2025-11-24 18:11:46] [INFO] RPS 543481/NF atualizado com NFS-e 534459
+[2025-11-24 18:11:46] [INFO] RPS 543483/NF atualizado com NFS-e 534457
+[2025-11-24 18:11:46] [INFO] RPS 543484/NF atualizado com NFS-e 534456
+[2025-11-24 18:11:46] [INFO] RPS 543486/NF atualizado com NFS-e 534454
+[2025-11-24 18:11:46] [INFO] RPS 543485/NF atualizado com NFS-e 534455
+[2025-11-24 18:11:46] [INFO] RPS 543490/NF atualizado com NFS-e 534453
+[2025-11-24 18:11:46] [INFO] RPS 543491/NF atualizado com NFS-e 534452
+[2025-11-24 18:11:46] [INFO] RPS 543493/NF atualizado com NFS-e 534450
+[2025-11-24 18:11:46] [INFO] RPS 543492/NF atualizado com NFS-e 534451
+[2025-11-24 18:11:46] [INFO] RPS 543495/NF atualizado com NFS-e 534448
+[2025-11-24 18:11:46] [INFO] RPS 543494/NF atualizado com NFS-e 534449
+[2025-11-24 18:11:46] [INFO] RPS 543496/NF atualizado com NFS-e 534447
+[2025-11-24 18:11:46] [INFO] RPS 543497/NF atualizado com NFS-e 534446
+[2025-11-24 18:11:46] [INFO] RPS 543498/NF atualizado com NFS-e 534445
+[2025-11-24 18:11:46] [INFO] RPS 543499/NF atualizado com NFS-e 534444
+[2025-11-24 18:11:46] [INFO] RPS 543500/NF atualizado com NFS-e 534443
+[2025-11-24 18:11:46] [INFO] RPS 543502/NF atualizado com NFS-e 534441
+[2025-11-24 18:11:46] [INFO] RPS 543501/NF atualizado com NFS-e 534442
+[2025-11-24 18:11:46] [INFO] RPS 543469/NF atualizado com NFS-e 534471
+[2025-11-24 18:11:46] [INFO] RPS 543471/NF atualizado com NFS-e 534469
+[2025-11-24 18:11:46] [INFO] RPS 543470/NF atualizado com NFS-e 534470
+[2025-11-24 18:11:46] [INFO] RPS 543472/NF atualizado com NFS-e 534468
+[2025-11-24 18:11:46] [INFO] RPS 543473/NF atualizado com NFS-e 534467
+[2025-11-24 18:11:46] [INFO] RPS 543475/NF atualizado com NFS-e 534465
+[2025-11-24 18:11:46] [INFO] RPS 543474/NF atualizado com NFS-e 534466
+[2025-11-24 18:11:46] [INFO] RPS 543476/NF atualizado com NFS-e 534464
+[2025-11-24 18:11:46] [INFO] RPS 543477/NF atualizado com NFS-e 534463
+[2025-11-24 18:11:46] [INFO] RPS 543517/NF atualizado com NFS-e 534426
+[2025-11-24 18:11:46] [INFO] RPS 543518/NF atualizado com NFS-e 534425
+[2025-11-24 18:11:46] [INFO] RPS 543519/NF atualizado com NFS-e 534424
+[2025-11-24 18:11:46] [INFO] RPS 543520/NF atualizado com NFS-e 534423
+[2025-11-24 18:11:46] [INFO] RPS 543521/NF atualizado com NFS-e 534422
+[2025-11-24 18:11:46] [INFO] Consulta lote concluída - Situação: 4
+[2025-11-24 20:07:12] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:07:12] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:07:14] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:07:14] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:07:14] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:07:14] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:07:14] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 20:07:15] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 20:07:18] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:07:18] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:07:18] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 20:07:18] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 20:15:50] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:15:50] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:15:50] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:15:50] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:15:50] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:15:50] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:15:50] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 20:15:50] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 20:15:52] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:15:52] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:15:52] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 20:15:52] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 20:16:04] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:16:04] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:16:04] [ERROR] Erro na query: Array
+(
+    [0] => Array
+        (
+            [0] => 22007
+            [SQLSTATE] => 22007
+            [1] => 242
+            [code] => 242
+            [2] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+            [message] => [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+        )
+
+)
+
+[2025-11-24 20:16:04] [ERROR] SQL: SELECT * FROM (
+                        SELECT
+                            ROW_NUMBER() OVER (ORDER BY Numero DESC) AS RowNum,
+                            Numero,
+                            Serie,
+                            Data,
+                            CodigoAtividade,
+                            TipoRecolhimento,
+                            Descricao,
+                            Valor,
+                            Aliquota,
+                            Imposto,
+                            P_Pis,
+                            V_Pis,
+                            P_Confins,
+                            V_Confins,
+                            P_INSS,
+                            V_INSS,
+                            P_IR,
+                            V_IR,
+                            P_CSLL,
+                            V_CSLL,
+                            Lote,
+                            NumeroNFe,
+                            Verificacao,
+                            DataEnvio,
+                            Situacao,
+                            M_Cancelamento
+                        FROM dbo.RPS
+                        WHERE (Situacao = 'N' OR Situacao IS NULL) AND Data >= ? AND Data <= ?
+                    ) AS RPS_Paginado
+                    WHERE RowNum BETWEEN 1 AND 50
+                    ORDER BY Numero DESC
+[2025-11-24 20:16:04] [ERROR] Params: Array
+(
+    [0] => 2025-08-01
+    [1] => 2025-08-30
+)
+
+[2025-11-24 20:16:04] [ERROR] Exceção na query: Erro ao executar query: [242] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+[2025-11-24 20:16:04] [ERROR] Erro ao buscar RPS pendentes: Erro ao executar query: [242] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]A conversão de um tipo de dados nvarchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+[2025-11-24 20:18:34] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:18:34] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:18:34] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:18:34] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:18:34] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:18:34] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:18:34] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 20:18:34] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 20:18:36] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:18:36] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:18:36] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50)
+[2025-11-24 20:18:36] [INFO] Total de RPS pendentes: 510199
+[2025-11-24 20:18:46] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:18:46] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:18:46] [INFO] Buscados 0 RPS pendentes (offset: 0, limite: 50) com filtro de data (2025-08-01 até 2025-08-30)
+[2025-11-24 20:18:47] [INFO] Total de RPS pendentes: 0
+[2025-11-24 20:19:09] [INFO] Conectando com Windows Authentication
+[2025-11-24 20:19:09] [INFO] Conexão com banco estabelecida com sucesso (GABRIEL / Prive)
+[2025-11-24 20:19:10] [INFO] Buscados 50 RPS pendentes (offset: 0, limite: 50) com filtro de data (2024-12-01 até 2024-12-30)
+[2025-11-24 20:19:10] [INFO] Total de RPS pendentes: 2722

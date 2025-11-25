@@ -99,10 +99,13 @@ class APIClient {
     // ===================================
 
     /**
-     * Busca RPS pendentes com paginação
+     * Busca RPS pendentes com paginação e filtros de data
      */
-    async getRpsPendentes(limite = 50, offset = 0) {
-        return this.get('rps.php', { action: 'pendentes', limite, offset });
+    async getRpsPendentes(limite = 50, offset = 0, dataInicio = null, dataFim = null) {
+        const params = { action: 'pendentes', limite, offset };
+        if (dataInicio) params.data_inicio = dataInicio;
+        if (dataFim) params.data_fim = dataFim;
+        return this.get('rps.php', params);
     }
 
     /**

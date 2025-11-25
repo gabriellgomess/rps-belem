@@ -280,7 +280,11 @@ async function carregarRpsPendentes(pagina = 1) {
         // Calcula offset
         const offset = (pagina - 1) * paginacaoAtual.itensPorPagina;
 
-        const response = await api.getRpsPendentes(paginacaoAtual.itensPorPagina, offset);
+        // Obtém filtros de data
+        const dataInicio = document.getElementById('filtro-data-inicio')?.value || null;
+        const dataFim = document.getElementById('filtro-data-fim')?.value || null;
+
+        const response = await api.getRpsPendentes(paginacaoAtual.itensPorPagina, offset, dataInicio, dataFim);
 
         if (response.success && response.data) {
             const rpsArray = response.data;
@@ -628,27 +632,22 @@ async function visualizarRps(numero, serie) {
 }
 
 /**
- * Filtra RPS por número e série
+ * Filtra RPS por número, série e data
  */
 function filtrarRps() {
-    const numero = document.getElementById('filtro-numero').value;
-    const serie = document.getElementById('filtro-serie').value;
+    // Recarrega os RPS pendentes com os filtros aplicados
+    carregarRpsPendentes(1);
+}
 
-    const linhas = document.querySelectorAll('#tbody-rps tr');
-
-    linhas.forEach(linha => {
-        const numeroTd = linha.cells[1]?.textContent;
-        const serieTd = linha.cells[2]?.textContent;
-
-        const matchNumero = !numero || numeroTd?.includes(numero);
-        const matchSerie = !serie || serieTd?.toLowerCase().includes(serie.toLowerCase());
-
-        if (matchNumero && matchSerie) {
-            linha.style.display = '';
-        } else {
-            linha.style.display = 'none';
-        }
-    });
+/**
+ * Limpa todos os filtros
+ */
+function limparFiltros() {
+    document.getElementById('filtro-numero').value = '';
+    document.getElementById('filtro-serie').value = '';
+    document.getElementById('filtro-data-inicio').value = '';
+    document.getElementById('filtro-data-fim').value = '';
+    carregarRpsPendentes(1);
 }
 
 // ===================================

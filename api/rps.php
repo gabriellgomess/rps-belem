@@ -13,7 +13,7 @@ class RPS {
     /**
      * Busca todos os RPS pendentes de transmissão
      */
-    public function getPendentes($limite = 50, $offset = 0) {
+    public function getPendentes($limite = 50, $offset = 0, $dataInicio = null, $dataFim = null) {
         try {
             // Garante que o limite e offset são inteiros
             $limite = (int)$limite;
@@ -23,6 +23,24 @@ class RPS {
             // (OFFSET/FETCH só funciona em SQL Server 2012+)
             $inicio = $offset + 1;
             $fim = $offset + $limite;
+
+            // Monta condição WHERE com filtros de data
+            $whereConditions = "(Situacao = 'N' OR Situacao IS NULL)";
+            $params = array();
+
+            if ($dataInicio) {
+                // Converte para formato YYYY-MM-DD 00:00:00 compatível com SQL Server antigo
+                $dataInicioFormatada = date('Y-m-d', strtotime($dataInicio)) . ' 00:00:00';
+                $whereConditions .= " AND CONVERT(VARCHAR(10), Data, 120) >= CONVERT(VARCHAR(10), ?, 120)";
+                $params[] = $dataInicioFormatada;
+            }
+
+            if ($dataFim) {
+                // Converte para formato YYYY-MM-DD 23:59:59 para incluir o dia inteiro
+                $dataFimFormatada = date('Y-m-d', strtotime($dataFim)) . ' 23:59:59';
+                $whereConditions .= " AND CONVERT(VARCHAR(10), Data, 120) <= CONVERT(VARCHAR(10), ?, 120)";
+                $params[] = $dataFimFormatada;
+            }
 
             $sql = "SELECT * FROM (
                         SELECT
@@ -53,15 +71,18 @@ class RPS {
                             Situacao,
                             M_Cancelamento
                         FROM dbo.RPS
-                        WHERE Situacao = 'N' OR Situacao IS NULL
+                        WHERE {$whereConditions}
                     ) AS RPS_Paginado
                     WHERE RowNum BETWEEN {$inicio} AND {$fim}
                     ORDER BY Numero DESC";
 
-            $stmt = $this->db->query($sql);
+            $stmt = $this->db->query($sql, $params);
             $results = $this->db->fetchAll($stmt);
 
-            logMessage("Buscados " . count($results) . " RPS pendentes (offset: {$offset}, limite: {$limite})");
+            $filtroLog = $dataInicio || $dataFim
+                ? " com filtro de data (" . ($dataInicio ?: 'início') . " até " . ($dataFim ?: 'hoje') . ")"
+                : "";
+            logMessage("Buscados " . count($results) . " RPS pendentes (offset: {$offset}, limite: {$limite}){$filtroLog}");
 
             return $results;
 
@@ -74,14 +95,30 @@ class RPS {
     /**
      * Conta total de RPS pendentes
      */
-    public function contarPendentes() {
+    public function contarPendentes($dataInicio = null, $dataFim = null) {
         try {
+            $whereConditions = "(Situacao = 'N' OR Situacao IS NULL)";
+            $params = array();
+
+            if ($dataInicio) {
+                // Converte para formato YYYY-MM-DD 00:00:00 compatível com SQL Server antigo
+                $dataInicioFormatada = date('Y-m-d', strtotime($dataInicio)) . ' 00:00:00';
+                $whereConditions .= " AND CONVERT(VARCHAR(10), Data, 120) >= CONVERT(VARCHAR(10), ?, 120)";
+                $params[] = $dataInicioFormatada;
+            }
+
+            if ($dataFim) {
+                // Converte para formato YYYY-MM-DD 23:59:59 para incluir o dia inteiro
+                $dataFimFormatada = date('Y-m-d', strtotime($dataFim)) . ' 23:59:59';
+                $whereConditions .= " AND CONVERT(VARCHAR(10), Data, 120) <= CONVERT(VARCHAR(10), ?, 120)";
+                $params[] = $dataFimFormatada;
+            }
+
             $sql = "SELECT COUNT(*) as total
                     FROM dbo.RPS
-                    WHERE Situacao = 'N'
-                    OR Situacao IS NULL";
+                    WHERE {$whereConditions}";
 
-            $stmt = $this->db->query($sql);
+            $stmt = $this->db->query($sql, $params);
             $result = $this->db->fetchOne($stmt);
 
             $total = $result['total'] ?? 0;
@@ -231,8 +268,10 @@ if (basename($_SERVER['SCRIPT_FILENAME']) === 'rps.php' && $_SERVER['REQUEST_MET
             case 'pendentes':
                 $limite = $_GET['limite'] ?? 50;
                 $offset = $_GET['offset'] ?? 0;
-                $data = $rps->getPendentes($limite, $offset);
-                $total = $rps->contarPendentes();
+                $dataInicio = $_GET['data_inicio'] ?? null;
+                $dataFim = $_GET['data_fim'] ?? null;
+                $data = $rps->getPendentes($limite, $offset, $dataInicio, $dataFim);
+                $total = $rps->contarPendentes($dataInicio, $dataFim);
                 jsonResponse([
                     'success' => true,
                     'data' => $data,
